@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2025-08-15 12:30">
+  <shop>
+    <name>безкомаров.рф</name>
+    <company>безкомаров.рф</company>
+    <url>https://безкомаров.рф/</url>
+    <platform>Сайт компании</platform>
+    <email>info@безкомаров.рф</email>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Услуги установки москитных сеток</category>
+    </categories>
+    <offers>
+      <offer id="ramochnye_setki" type="service" available="true">
+        <name>Рамочные москитные сетки</name>
+        <categoryId>1</categoryId>
+        <url>https://безкомаров.рф/</url>
+        <price>1000</price>
+        <currencyId>RUB</currencyId>
+        <vendor>безкомаров.рф</vendor>
+        <description>Установка рамочных москитных сеток на окна и балконы. Качественные материалы, надежная фиксация.</description>
+        <region>Дагомыс, Сочи, Хоста, Мацеста, Адлер, Сириус, Красная Поляна</region>
+        <delivery>false</delivery>
+        <service>true</service>
+      </offer>
+
+      <offer id="setki_plisery" type="service" available="true">
+        <name>Сетки-плиссе сдвижные</name>
+        <categoryId>1</categoryId>
+        <url>https://безкомаров.рф/</url>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <vendor>безкомаров.рф</vendor>
+        <description>Установка сдвижных москитных сеток-плиссе для дверей и окон. Компактно и удобно.</description>
+        <region>Дагомыс, Сочи, Хоста, Мацеста, Адлер, Сириус, Красная Поляна</region>
+        <delivery>false</delivery>
+        <service>true</service>
+      </offer>
+
+      <offer id="setki_vstavnye" type="service" available="true">
+        <name>Вставные москитные сетки без сверления</name>
+        <categoryId>1</categoryId>
+        <url>https://безкомаров.рф/</url>
+        <price>1200</price>
+        <currencyId>RUB</currencyId>
+        <vendor>безкомаров.рф</vendor>
+        <description>Вставные москитные сетки, которые устанавливаются без сверления оконной рамы. Быстро и удобно.</description>
+        <region>Дагомыс, Сочи, Хоста, Мацеста, Адлер, Сириус, Красная Поляна</region>
+        <delivery>false</delivery>
+        <service>true</service>
+      </offer>
+
+      <offer id="setki_antiallergic" type="service" available="true">
+        <name>Сетки-антипы (для аллергиков)</name>
+        <categoryId>1</categoryId>
+        <url>https://безкомаров.рф/</url>
+        <price>1800</price>
+        <currencyId>RUB</currencyId>
+        <vendor>безкомаров.рф</vendor>
+        <description>Установка сеток-антипыльцевых для защиты от пыльцы и аллергенов. Идеально для аллергиков.</description>
+        <region>Дагомыс, Сочи, Хоста, Мацеста, Адлер, Сириус, Красная Поляна</region>
+        <delivery>false</delivery>
+        <service>true</service>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
